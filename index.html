@@ -1,0 +1,97 @@
+index.html
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroSustentável | O Futuro da Terra</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <div class="container header-container">
+            <div class="logo">
+                <i class="fa-solid fa-leaf"></i> Agro<span>Sustentável</span>
+            </div>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#inicio">Início</a></li>
+                    <li><a href="#sobre">Sobre Nós</a></li>
+                    <li><a href="#pilares">Pilares</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+            <button class="btn-theme" id="theme-toggle"><i class="fa-solid fa-moon"></i></button>
+        </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="container hero-content">
+            <h1>Inovação tecnológica aplicada ao campo.</h1>
+            <p>Cultivando o amanhã com o equilíbrio perfeito entre produtividade e preservação ambiental.</p>
+            <a href="#sobre" class="btn-primary">Saiba Mais</a>
+        </div>
+    </section>
+
+    <section id="sobre" class="sobre container">
+        <div class="sobre-grid">
+            <div class="sobre-img">
+                <img src="https://images.unsplash.com/photo-1560493676-04071c5f467b?auto=format&fit=crop&w=600&q=80" alt="Plantação sustentável com tecnologia">
+            </div>
+            <div class="sobre-text">
+                <h2>Tecnologia a serviço da natureza</h2>
+                <p>O agronegócio sustentável une práticas tradicionais de cultivo ao monitoramento digital avançado. Nosso objetivo é otimizar o uso de recursos hídricos, reduzir o impacto de defensivos químicos e garantir a saúde do solo para as próximas gerações.</p>
+                <p>Utilizamos inteligência de dados para prever safras e evitar o desperdício, transformando o campo em um ecossistema inteligente e autossuficiente.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="pilares" class="pilares">
+        <div class="container">
+            <h2 class="section-title">Nossos Pilares</h2>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-droplet"></i></div>
+                    <h3>Gestão Hídrica</h3>
+                    <p>Sistemas de irrigação gota a gota automatizados que reduzem o consumo de água em até 40%.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-seedling"></i></div>
+                    <h3>Solo Vivo</h3>
+                    <p>Rotação de culturas e adubação orgânica para manter os nutrientes da terra sem esgotá-la.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fa-solid fa-chart-line"></i></div>
+                    <h3>Eco-Eficiência</h3>
+                    <p>Análise de dados via satélite para monitorar o crescimento e prevenir pragas cirurgicamente.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contato container">
+        <h2>Fale Conosco</h2>
+        <p>Quer transformar sua produção ou conhecer nossos projetos? Envie uma mensagem.</p>
+        <form id="contact-form" class="form-contato">
+            <input type="text" placeholder="Seu Nome" required>
+            <input type="email" placeholder="Seu E-mail" required>
+            <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+            <button type="submit" class="btn-primary">Enviar Mensagem</button>
+        </form>
+    </section>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 AgroSustentável. Todos os direitos reservados.</p>
+            <div class="socials">
+                <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
